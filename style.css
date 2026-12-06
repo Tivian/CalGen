@@ -79,6 +79,11 @@ html {
 	cursor: pointer;
 }
 
+#snackbar {
+	max-width: calc(100vw - 30px);
+	overflow-wrap: anywhere;
+}
+
 .picker-placeholder {
 	width: 0;
 }
